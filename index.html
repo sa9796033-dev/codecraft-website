@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>افتتاح شركة CodeCraft</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#000;            
+      --text:#21ff8b;       
+      --text-soft:#a6ffcc;  
+      --line:#0a2818;       
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:"Cairo",sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      text-align:center;
+      scroll-behavior:smooth;
+    }
+
+    /* ====== Header ====== */
+    .header{
+      position:sticky;top:0;z-index:10;
+      background:rgba(0,0,0,.8);backdrop-filter:blur(8px);
+      border-bottom:1px solid var(--line);
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px}
+    .brand img{width:70px;height:70px;object-fit:contain}
+    .btn-solid,.btn-outline{
+      display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;
+      padding:10px 18px;transition:.25s;
+    }
+    .btn-solid{background:var(--text);color:#00140a;border:1px solid var(--text)}
+    .btn-outline{border:1px solid var(--text);color:var(--text)}
+
+    /* ====== Sections ====== */
+    section{
+      min-height:100vh; /* كل سكشن = صفحة كاملة */
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      padding:40px 20px;
+      border-bottom:1px solid var(--line);
+    }
+
+    /* ====== Hero ====== */
+    .hero h1{font-size:46px;margin-bottom:20px}
+    .hero p{max-width:700px;font-size:22px;color:var(--text-soft);line-height:1.8}
+
+    /* ====== Service Slides ====== */
+    .service h2{
+      font-size:38px;
+      margin-bottom:20px;
+    }
+    .service p{
+      font-size:22px;
+      max-width:720px;
+      color:var(--text-soft);
+      line-height:1.9;
+    }
+
+    /* ====== Contact ====== */
+    .contact h2{font-size:32px;margin-bottom:14px}
+    .phone{
+      display:block;font-size:26px;font-weight:800;color:var(--text);
+      text-decoration:none;margin:14px 0 20px;
+    }
+    .btns{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+    .btns a{font-size:20px}
+
+    /* ====== Footer ====== */
+    .footer{
+      border-top:1px solid var(--line);
+      color:var(--text-soft);
+      padding:22px 12px;
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="nav">
+    <div class="brand">
+      <img src="ChatGPT Image Sep 2, 2025, 04_58_29 PM.png" alt="CodeCraft logo">
+      <span>CodeCraft</span>
+    </div>
+    <a class="btn-solid" href="#contact">احجز الآن</a>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <h1>افتتاح شركة <span class="accent">CodeCraft</span></h1>
+    <p>
+      متخصّصون في تعليم البرمجة، دعم المواد الجامعية، وتصميم ملفات
+      PDF وPowerPoint وWord لأي كلية — بأسعار ممتازة.
+    </p>
+    <a class="btn-outline" href="#service1">خدماتنا</a>
+  </section>
+
+  <!-- Services -->
+  <section id="service1" class="service">
+    <h2>كورس أساسيات البرمجة</h2>
+    <p>منطق البرمجة، المتغيرات، الشروط، الحلقات، والدوال بمشاريع عملية.</p>
+  </section>
+
+  <section id="service2" class="service">
+    <h2>مواد جامعية</h2>
+    <p>شرح ومراجعات لمقررات الحاسب وهندسة البرمجيات وخطط مذاكرة ذكية.</p>
+  </section>
+
+  <section id="service3" class="service">
+    <h2>ملفات احترافية</h2>
+    <p>تصميم وتسليم ملفات PDF وPPT وWord بطريقة منظمة وجذابة.</p>
+  </section>
+
+  <section id="service4" class="service">
+    <h2>تصميم صفحات</h2>
+    <p>نصمّم صفحات ويب Landing Pages احترافية وسريعة الاستجابة لعرض خدماتك.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>للتواصل والحجز</h2>
+    <a class="phone" href="tel:01558250758">01558250758</a>
+    <div class="btns">
+      <a class="btn-solid" href="tel:01558250758">اتصال مباشر</a>
+      <a class="btn-outline" target="_blank" href="https://wa.me/201558250758">واتساب</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  © <span id="y"></span> CodeCraft — جميع الحقوق محفوظة
+</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
